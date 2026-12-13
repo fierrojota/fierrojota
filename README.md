@@ -18,9 +18,19 @@ Actualmente soy parte del equipo de ingeniería de [Fz Sports](https://www.fzspo
 
 Cada video subido a [@fierrojota](https://www.youtube.com/@fierrojota) muestra cómo le pongo proceso a mi vida, en tres ejes: **ingeniería y carrera**, **vida en construcción** (familia, básquetbol, frustraciones reales) y **biblioteca** (libros y anime).
 
+### 📚 Serie: [Del prototipo a app real](https://www.youtube.com/playlist?list=PLfvJiH1vO9Jo)
+
+Tomo el prototipo de una app de finanzas hecho con IA y lo llevo a una app de verdad: con método (Spec Kit de GitHub, specs y TDD), implementada y desplegada gratis.
+
+1. ▶️ [Pedí un crédito para pagar otro crédito (y armé una app con IA)](https://youtu.be/5OsH1V_EqMs) — la regla 50-30-20 y el prototipo con Gemini + Canvas y Claude + Artifacts. Prompts: [gist](https://gist.github.com/fierrojota/99e9e69a6c3b0a186792fb9f01385baf).
+2. ▶️ [Del prototipo a una app real con Spec Kit (1/3)](https://youtu.be/PNLU8Ei2li8) — constitución, specs, clarify, plan y tareas, más el diseño en Google Stitch, antes de escribir una sola línea de código. Repo: [spec-kit-finanzas](https://github.com/fierrojota/spec-kit-finanzas) · constitución y prompt de Stitch: [gist](https://gist.github.com/fierrojota/6c8fe13852efac284730d4df5336d257).
+3. 🔜 **Implementación (2/3)** — el agente implementa por slices, con TDD y dos paradas, y te muestro dónde se equivocó igual.
+4. 🔜 **Deploy (3/3)** — la app publicada gratis (Render, Vercel, MongoDB Atlas, Upstash).
+
+### Otros videos
+
 - ▶️ [¿Qué hago ahora?](https://youtu.be/utNbTEwnnLc) — el comando `/now` que le pregunta a mi terminal qué hacer primero. Template: [now-skill-demo](https://github.com/fierrojota/now-skill-demo).
 - ▶️ [Me perdí las finales por una lesión](https://youtu.be/GMUrS4w09RY) — lo que le diría a mi yo de 15 años.
-- ▶️ [Pedí un crédito para pagar otro crédito (y armé una app con IA)](https://youtu.be/5OsH1V_EqMs) — la regla 50-30-20 y un prototipo de app de presupuesto con Gemini + Canvas y Claude + Artifacts. Prompts: [gist](https://gist.github.com/fierrojota/99e9e69a6c3b0a186792fb9f01385baf). Primera parte de la serie [Del prototipo a app real](https://www.youtube.com/playlist?list=PLfvJiH1vO9Jo).
 
 ## 🛠 Proyectos
 
